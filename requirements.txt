@@ -1,0 +1,66 @@
+# =========================
+# CORE LLM + AGENT FRAMEWORK
+# =========================
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# =========================
+# MISTRAL AI
+# =========================
+langchain-mistralai
+mistralai
+
+# =========================
+# SEARCH TOOL
+# =========================
+tavily-python
+
+# =========================
+# WEB SCRAPING
+# =========================
+beautifulsoup4
+requests
+lxml
+html5lib
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+python-dotenv
+
+# =========================
+# TERMINAL OUTPUT / DEBUGGING
+# =========================
+rich
+
+# =========================
+# ASYNC + HTTP CLIENTS
+# =========================
+httpx
+aiohttp
+
+# =========================
+# DATA VALIDATION
+# =========================
+pydantic
+
+# =========================
+# TOKEN / TEXT PROCESSING
+# =========================
+tiktoken
+
+# =========================
+# OPTIONAL UTILITIES
+# =========================
+numpy
+pandas
+
+# =========================
+# NOTEBOOK SUPPORT (OPTIONAL)
+# =========================
+jupyter
+ipykernel
+streamlit
